@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+license: MIT
+title: "Learned Diffractive Optics for Quantum-Optimal Inference"
+authors:
+- family-names: "Filipovich"
+  given-names: "Matthew J."
+  orcid: "https://orcid.org/0000-0002-2195-698X"
+- family-names: "Duplinskii"
+  given-names: "Alexander"
+- family-names: "Lvovsky"
+  given-names: "A. I."
+preferred-citation:
+  type: article
+  authors:
+  - family-names: "Filipovich"
+    given-names: "Matthew J."
+    orcid: "https://orcid.org/0000-0002-2195-698X"
+  - family-names: "Duplinskii"
+    given-names: "Alexander"
+  - family-names: "Lvovsky"
+    given-names: "A. I."
+  doi: "10.48550/arXiv.2609.08014"
+  journal: "arXiv"
+  month: 9
+  title: "Learned Diffractive Optics for Quantum-Optimal Inference"
+  url: "https://arxiv.org/abs/2609.08014"
+  year: 2026
+
+
+

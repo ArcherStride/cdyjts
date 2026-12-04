@@ -1,0 +1,25 @@
+[project]
+name = "learned-diffractive-optics"
+version = "0.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "torch<2.11",
+    "torchoptics==1.0.2",
+    "numpy",
+    "matplotlib",
+    "torchvision",
+    "pillow",
+]
+
+[dependency-groups]
+dev = ["ruff"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["ARG", "B", "C4", "E", "F", "FURB", "I", "N806", "PERF", "PIE", "PTH", "RET", "RUF", "SIM", "T20", "UP"]
+ignore = ["B905"]
